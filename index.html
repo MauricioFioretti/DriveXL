@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Drive Gigante</title>
   <link rel="icon" href="./img/B-12-7-2024.png" type="image/png">
-  <link rel="stylesheet" href="./css/estilos.css" />
-  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <link rel="stylesheet" href="./css/estilos.css?v=2" />
+  <script type="module" src="./js/scripts.js?v=2"></script>
 </head>
 
 <body>
@@ -17,7 +17,7 @@
       <div class="logo">DG</div>
       <div>
         <div class="title">Drive Gigante</div>
-        <div class="subtitle">Multi-cuenta • Drive only</div>
+        <div class="subtitle">Multi-cuenta • <a href="privacidad.html">Privacidad</a></div>
       </div>
     </div>
 
@@ -56,7 +56,7 @@
         <button class="iconbtn" id="btnCloseAccounts" title="Cerrar">✕</button>
       </div>
       <div id="accounts"></div>
-      <p class="hint">Tip: para agregar otra cuenta, apretá “Agregar cuenta” y elegí otro Gmail.</p>
+      <p class="hint">Para agregar otra cuenta, tocá “Agregar cuenta” y elegí otro Gmail. Tiene que estar invitada a la planilla driveXL.</p>
     </aside>
 
     <!-- MAIN -->
@@ -89,6 +89,7 @@
           <label class="field">
             <span>Archivo</span>
             <input id="fileInput" type="file" />
+
           </label>
 
           <label class="field" style="min-width:260px;">
@@ -202,6 +203,7 @@
           <select id="typeFilter">
             <option value="all">Todos</option>
             <option value="folders">Carpetas</option>
+              <option value="video">Videos</option>
             <option value="pdf">PDF</option>
             <option value="images">Imágenes</option>
             <option value="gdoc">Docs</option>
@@ -227,13 +229,12 @@
 
       <!-- RESULTS -->
       <div id="files"></div>
+      <p class="hint" id="masWrap" hidden><button class="btnSmall" type="button" id="btnMas">Mostrar más</button></p>
     </section>
   </main>
 
-  <div class="toast" id="toast" style="display:none;"></div>
+  <div class="toast" id="toast" role="status" style="display:none;"></div>
   <div id="scrim" class="scrim" style="display:none;"></div>
-
-  <script src="./js/scripts.js"></script>
 </body>
 
 </html>
