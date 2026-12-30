@@ -1,0 +1,18 @@
+{
+  "id": "/DriveXL/",
+  "name": "Drive Gigante",
+  "short_name": "Drive Gigante",
+  "description": "Varias cuentas de Google Drive en un solo lugar",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#000000",
+  "theme_color": "#0b1220",
+  "icons": [
+    { "src": "./img/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./img/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./img/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "./img/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
